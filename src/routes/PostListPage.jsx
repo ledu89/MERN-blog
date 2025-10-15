@@ -13,10 +13,9 @@ const PostListPage = () => {
       >
         {open ? "Close" : "Filter or Search"}
       </button>
-      <div className="flex flex-col-reverse md:flex-row gap-8">
-        <div className="">
-          <PostList />
-        </div>
+      <div className="flex flex-col-reverse md:flex-row  justify-between ">
+        <PostList />
+
         <div className={`${open ? "block" : "hidden"} md:block`}>
           <SideMenu />
         </div>
